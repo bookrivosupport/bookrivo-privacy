@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#faf8f4">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BookRivo – شروط الاستخدام | Terms of Use</title>
+<meta name="description" content="BookRivo terms of use / شروط استخدام تطبيق BookRivo">
+<style>
+:root{
+  --bg:#faf8f4; --ink:#1d1a17; --muted:#6c645c; --line:#e4ded5; --accent:#8f5a3a; --soft:#f2ede6;
+  --serif:"Iowan Old Style","Palatino Linotype","Book Antiqua",Georgia,"Noto Naskh Arabic","Geeza Pro",serif;
+  --sans:"Segoe UI","SF Pro Text",system-ui,-apple-system,"Noto Sans Arabic","Noto Sans",Roboto,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{--bg:#131110;--ink:#ece6df;--muted:#a49a90;--line:#2c2723;--accent:#d3a07a;--soft:#1b1816}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 var(--sans);-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:28px 20px 40px}
+header{display:flex;justify-content:space-between;align-items:center;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.brand{font:600 .8rem/1 var(--sans);letter-spacing:.32em;color:var(--accent)}
+.lang{display:flex;gap:2px;font-size:.85rem}
+.lang button{background:none;border:0;color:var(--muted);padding:6px 10px;cursor:pointer;font:inherit;border-bottom:1.5px solid transparent}
+.lang button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+.lang button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+h1.title{font:600 clamp(1.9rem,6vw,2.5rem)/1.2 var(--serif);margin:44px 0 8px;letter-spacing:-.01em}
+.meta{color:var(--muted);font-size:.88rem;margin:0 0 36px}
+section{padding:26px 0;border-top:1px solid var(--line)}
+section.lead{background:var(--soft);border:0;border-inline-start:2px solid var(--accent);padding:22px 24px;margin:0 0 14px;border-radius:2px}
+section.lead + section{border-top:0}
+h2{display:flex;align-items:baseline;gap:14px;margin:0 0 10px;font:600 1.12rem/1.5 var(--serif)}
+h2 .n{font:500 .78rem/1 var(--sans);color:var(--accent);letter-spacing:.08em;font-variant-numeric:tabular-nums;min-width:1.6em}
+p,ul{margin:8px 0;color:var(--ink)}
+section > :not(h2){padding-inline-start:calc(1.6em + 14px)}
+section.lead > :not(h2){padding-inline-start:0}
+ul{padding-inline-start:calc(1.6em + 14px + 20px)!important}
+section.lead ul{padding-inline-start:20px!important}
+li{margin:5px 0}
+li::marker{color:var(--accent)}
+strong{font-weight:600}
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+.table-scroll{padding-inline-start:calc(1.6em + 14px)!important;margin-top:10px}
+section.lead .table-scroll{padding-inline-start:0!important}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th{font:600 .72rem/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:start;padding:0 12px 10px 0;border-bottom:1px solid var(--ink)}
+td{padding:12px 12px 12px 0;border-bottom:1px solid var(--line);vertical-align:top;text-align:start}
+td:first-child{font-weight:600;width:38%;padding-inline-end:20px}
+[dir=rtl] th,[dir=rtl] td{padding:12px 0 12px 12px}
+[dir=rtl] th{padding-bottom:10px}
+[dir=rtl] td:first-child{padding-inline-end:20px}
+footer{margin-top:28px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+footer a{color:var(--muted)}
+[data-lang-block]{display:none}
+html[data-lang="ar"] [data-lang-block="ar"],html[data-lang="en"] [data-lang-block="en"]{display:block}
+html[data-lang="ar"] [data-l="en"],html[data-lang="en"] [data-l="ar"]{display:none}
+html:not([data-lang]) [data-lang-block]{display:block}
+html:not([data-lang]) [data-lang-block="en"]{direction:ltr;text-align:left;margin-top:40px}
+@media (max-width:560px){
+  .wrap{padding:20px 16px 32px}
+  section > :not(h2),.table-scroll{padding-inline-start:0!important}
+  ul{padding-inline-start:20px!important}
+  table,tbody,tr,td{display:block;width:100%}
+  tr:first-child{display:none}
+  tr{padding:12px 0;border-bottom:1px solid var(--line)}
+  td{border:0;padding:0!important;white-space:normal!important}
+  td:first-child{margin-bottom:2px}
+}
+@media print{.lang{display:none}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand">BOOKRIVO</div>
+  <div class="lang" role="group" aria-label="Language">
+    <button id="btn-ar" type="button" aria-pressed="true">العربية</button>
+    <button id="btn-en" type="button" aria-pressed="false">English</button>
+  </div>
+</header>
+
+<div data-lang-block="ar" dir="rtl" lang="ar">
+<h1 class="title">شروط الاستخدام</h1>
+<p class="meta">آخر تحديث: 4 ديسمبر 2026</p>
+<section>
+<h2><span class="n">1</span><span>القبول</span></h2>
+<p>باستخدامك تطبيق BookRivo («التطبيق») فإنك توافق على هذه الشروط وعلى <a href="./">سياسة الخصوصية</a>.</p>
+</section>
+<section>
+<h2><span class="n">2</span><span>الترخيص</span></h2>
+<p>يُرخَّص لك باستخدام التطبيق لأغراضك الشخصية. لا يجوز نسخه أو تعديله أو الالتفاف على قيود الاشتراك.</p>
+</section>
+<section>
+<h2><span class="n">3</span><span>الاشتراك</span></h2>
+<ul>
+<li>يتوفر اشتراك Premium شهري أو سنوي. السعر ومدة الاشتراك يظهران في صفحة الاشتراك قبل الشراء.</li>
+<li>الدفع يتم من حساب Google Play الخاص بك.</li>
+<li>يتجدد الاشتراك تلقائيًا في نهاية كل فترة ما لم تلغه قبل موعد التجديد.</li>
+<li>الإلغاء من Google Play ← الاشتراكات ← BookRivo، أو من زر «إدارة الاشتراك» في التطبيق.</li>
+<li>بعد الإلغاء تبقى مزايا Premium حتى نهاية الفترة المدفوعة (شهر للشهري، سنة للسنوي) ثم تُقفل.</li>
+<li>الاسترداد يتم عبر Google Play وفق <a href="https://support.google.com/googleplay/answer/2479637">سياسة الاسترداد</a>.</li>
+<li>لاستعادة اشتراكك على جهاز جديد استخدم زر «استرجاع المشتريات» بنفس حساب Google.</li>
+</ul>
+</section>
+<section>
+<h2><span class="n">4</span><span>بياناتك والنسخ الاحتياطي</span></h2>
+<p>بياناتك محفوظة على جهازك فقط. أنت مسؤول عن نسخها احتياطيًا، فحذف التطبيق أو فقدان الجهاز أو استخدام «حذف كل البيانات» قد يفقدك بياناتك نهائيًا ولا نستطيع استرجاعها.</p>
+</section>
+<section>
+<h2><span class="n">5</span><span>إخلاء المسؤولية</span></h2>
+<p>يُقدَّم التطبيق «كما هو» دون ضمانات. دقة استخراج النص والترجمة تقريبية وقد تحتوي أخطاء. لا نتحمل مسؤولية فقدان البيانات أو أي ضرر ناتج عن استخدام التطبيق، بالقدر الذي يسمح به القانون.</p>
+</section>
+<section>
+<h2><span class="n">6</span><span>التعديلات</span></h2>
+<p>قد نعدّل هذه الشروط، وسيتغير تاريخ آخر تحديث أعلى الصفحة. استمرارك في استخدام التطبيق يعني قبولك للتعديل.</p>
+</section>
+<section>
+<h2><span class="n">7</span><span>التواصل</span></h2>
+<p><a href="mailto:bookrivo.support@gmail.com">bookrivo.support@gmail.com</a></p>
+</section>
+</div>
+
+<div data-lang-block="en" dir="ltr" lang="en">
+<h1 class="title">Terms of Use</h1>
+<p class="meta">Last updated: December 4, 2026</p>
+<section>
+<h2><span class="n">1</span><span>Acceptance</span></h2>
+<p>By using the BookRivo app (the “App”) you agree to these Terms and to the <a href="./">Privacy Policy</a>.</p>
+</section>
+<section>
+<h2><span class="n">2</span><span>License</span></h2>
+<p>You may use the App for your personal purposes. You may not copy or modify it, or bypass the subscription restrictions.</p>
+</section>
+<section>
+<h2><span class="n">3</span><span>Subscription</span></h2>
+<ul>
+<li>A monthly or yearly Premium subscription is available. The price and period are shown on the subscription screen before purchase.</li>
+<li>Payment is charged to your Google Play account.</li>
+<li>The subscription renews automatically at the end of each period unless you cancel before the renewal date.</li>
+<li>Cancel in Google Play → Subscriptions → BookRivo, or with the “Manage subscription” button in the App.</li>
+<li>After cancelling, Premium features stay active until the end of the paid period (one month for monthly, one year for yearly), then lock.</li>
+<li>Refunds are handled by Google Play under its <a href="https://support.google.com/googleplay/answer/2479637">refund policy</a>.</li>
+<li>To restore your subscription on a new device, use “Restore purchases” with the same Google account.</li>
+</ul>
+</section>
+<section>
+<h2><span class="n">4</span><span>Your data and backups</span></h2>
+<p>Your data is stored on your device only. You are responsible for backing it up: uninstalling the App, losing your device or using “Delete All Data” may erase your data permanently, and we cannot recover it.</p>
+</section>
+<section>
+<h2><span class="n">5</span><span>Disclaimer</span></h2>
+<p>The App is provided “as is” without warranties. Text extraction and translation are approximate and may contain errors. To the extent permitted by law, we are not liable for data loss or any damage arising from use of the App.</p>
+</section>
+<section>
+<h2><span class="n">6</span><span>Changes</span></h2>
+<p>We may change these Terms, and the “Last updated” date at the top will change. Continuing to use the App means you accept the change.</p>
+</section>
+<section>
+<h2><span class="n">7</span><span>Contact</span></h2>
+<p><a href="mailto:bookrivo.support@gmail.com">bookrivo.support@gmail.com</a></p>
+</section>
+</div>
+
+<footer>
+  <a href="./"><span data-l="ar">سياسة الخصوصية</span><span data-l="en">Privacy Policy</span></a>
+  <span>·</span>
+  <a href="mailto:bookrivo.support@gmail.com">bookrivo.support@gmail.com</a>
+</footer>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement,ar=document.getElementById('btn-ar'),en=document.getElementById('btn-en');
+  function set(l){
+    root.setAttribute('data-lang',l);
+    root.lang=l;root.dir=l==='ar'?'rtl':'ltr';
+    ar.setAttribute('aria-pressed',l==='ar');en.setAttribute('aria-pressed',l==='en');
+    try{localStorage.setItem('lang',l)}catch(e){}
+  }
+  var l='ar';
+  try{l=localStorage.getItem('lang')||((navigator.language||'').indexOf('ar')===0?'ar':'en')}catch(e){}
+  if(location.hash==='#en')l='en';if(location.hash==='#ar')l='ar';
+  ar.onclick=function(){set('ar')};en.onclick=function(){set('en')};
+  set(l);
+})();
+</script>
+</body>
+</html>

@@ -2,72 +2,301 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<meta name="theme-color" content="#faf8f4">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BookRivo – سياسة الخصوصية</title>
-<meta name="robots" content="index,follow">
+<title>BookRivo – سياسة الخصوصية | Privacy Policy</title>
+<meta name="description" content="BookRivo privacy policy / سياسة خصوصية تطبيق BookRivo">
 <style>
-:root{--bg:#f6f4ef;--card:#fff;--text:#1d1b18;--muted:#6b665e;--accent:#c76a1b;--border:#e6e1d6}
-@media (prefers-color-scheme:dark){:root{--bg:#121212;--card:#1c1c1e;--text:#f1eee8;--muted:#a39d92;--accent:#f0953f;--border:#2c2c2e}}
+:root{
+  --bg:#faf8f4; --ink:#1d1a17; --muted:#6c645c; --line:#e4ded5; --accent:#8f5a3a; --soft:#f2ede6;
+  --serif:"Iowan Old Style","Palatino Linotype","Book Antiqua",Georgia,"Noto Naskh Arabic","Geeza Pro",serif;
+  --sans:"Segoe UI","SF Pro Text",system-ui,-apple-system,"Noto Sans Arabic","Noto Sans",Roboto,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{--bg:#131110;--ink:#ece6df;--muted:#a49a90;--line:#2c2723;--accent:#d3a07a;--soft:#1b1816}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,Cairo,Tahoma,Arial,sans-serif}
-main{max-width:760px;margin:0 auto;padding:20px 16px 48px}
-.hero,.card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:20px;margin-bottom:14px}
-.hero{text-align:center}
-.badge{width:60px;height:60px;border-radius:50%;background:color-mix(in srgb,var(--accent) 16%,transparent);display:grid;place-items:center;font-size:28px;margin:0 auto 10px}
-h1{margin:0;font-size:26px} h3{margin:14px 0 6px;font-size:19px}
-.app{margin:2px 0 0;color:var(--muted)} .upd{color:var(--muted);font-size:13px;margin-bottom:0}
-h2{margin:0 0 10px;font-size:18px;display:flex;gap:10px;align-items:center} .ic{font-size:20px}
-p{margin:0 0 10px} ul{margin:0 0 6px;padding-inline-start:22px} li{margin-bottom:6px}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 var(--sans);-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:28px 20px 40px}
+header{display:flex;justify-content:space-between;align-items:center;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.brand{font:600 .8rem/1 var(--sans);letter-spacing:.32em;color:var(--accent)}
+.lang{display:flex;gap:2px;font-size:.85rem}
+.lang button{background:none;border:0;color:var(--muted);padding:6px 10px;cursor:pointer;font:inherit;border-bottom:1.5px solid transparent}
+.lang button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+.lang button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+h1.title{font:600 clamp(1.9rem,6vw,2.5rem)/1.2 var(--serif);margin:44px 0 8px;letter-spacing:-.01em}
+.meta{color:var(--muted);font-size:.88rem;margin:0 0 36px}
+section{padding:26px 0;border-top:1px solid var(--line)}
+section.lead{background:var(--soft);border:0;border-inline-start:2px solid var(--accent);padding:22px 24px;margin:0 0 14px;border-radius:2px}
+section.lead + section{border-top:0}
+h2{display:flex;align-items:baseline;gap:14px;margin:0 0 10px;font:600 1.12rem/1.5 var(--serif)}
+h2 .n{font:500 .78rem/1 var(--sans);color:var(--accent);letter-spacing:.08em;font-variant-numeric:tabular-nums;min-width:1.6em}
+p,ul{margin:8px 0;color:var(--ink)}
+section > :not(h2){padding-inline-start:calc(1.6em + 14px)}
+section.lead > :not(h2){padding-inline-start:0}
+ul{padding-inline-start:calc(1.6em + 14px + 20px)!important}
+section.lead ul{padding-inline-start:20px!important}
+li{margin:5px 0}
 li::marker{color:var(--accent)}
-.note{font-weight:700} .mail a{color:var(--accent);font-weight:700;word-break:break-all}
+strong{font-weight:600}
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+.table-scroll{padding-inline-start:calc(1.6em + 14px)!important;margin-top:10px}
+section.lead .table-scroll{padding-inline-start:0!important}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th{font:600 .72rem/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:start;padding:0 12px 10px 0;border-bottom:1px solid var(--ink)}
+td{padding:12px 12px 12px 0;border-bottom:1px solid var(--line);vertical-align:top;text-align:start}
+td:first-child{font-weight:600;width:38%;padding-inline-end:20px}
+[dir=rtl] th,[dir=rtl] td{padding:12px 0 12px 12px}
+[dir=rtl] th{padding-bottom:10px}
+[dir=rtl] td:first-child{padding-inline-end:20px}
+footer{margin-top:28px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+footer a{color:var(--muted)}
+[data-lang-block]{display:none}
+html[data-lang="ar"] [data-lang-block="ar"],html[data-lang="en"] [data-lang-block="en"]{display:block}
+html[data-lang="ar"] [data-l="en"],html[data-lang="en"] [data-l="ar"]{display:none}
+html:not([data-lang]) [data-lang-block]{display:block}
+html:not([data-lang]) [data-lang-block="en"]{direction:ltr;text-align:left;margin-top:40px}
+@media (max-width:560px){
+  .wrap{padding:20px 16px 32px}
+  section > :not(h2),.table-scroll{padding-inline-start:0!important}
+  ul{padding-inline-start:20px!important}
+  table,tbody,tr,td{display:block;width:100%}
+  tr:first-child{display:none}
+  tr{padding:12px 0;border-bottom:1px solid var(--line)}
+  td{border:0;padding:0!important;white-space:normal!important}
+  td:first-child{margin-bottom:2px}
+}
+@media print{.lang{display:none}body{background:#fff;color:#000}}
 </style>
 </head>
 <body>
-<main>
-<article>
-<header class="hero"><div class="badge">🔒</div><h1>سياسة الخصوصية</h1><p class="app">BookRivo</p>
-<h3>بياناتك تبقى على جهازك</h3><p>يعمل BookRivo بالكامل دون إنترنت. لا توجد حسابات ولا إعلانات ولا أدوات تحليل، ولا نجمع بياناتك الشخصية على أي سيرفر.</p><p class="upd">آخر تحديث: 25 نوفمبر 2026</p></header>
-<section class="card"><h2><span class="ic">🗂️</span>ما الذي يحفظه التطبيق</h2>
-<p>لكي يعمل، يحفظ BookRivo البيانات التالية على جهازك فقط، داخل مساحة التطبيق الخاصة:</p>
-<ul><li>كتبك وتقدّم قراءتك (العناوين، المؤلفون، الصفحات، الحالة)</li><li>ملاحظاتك واقتباساتك</li><li>جلسات القراءة والإحصائيات والإنجازات وخطط تقويم القراءة</li><li>اسم ملفك الشخصي وصورته إن أضفتهما</li><li>إعدادات التطبيق (المظهر، اللغة، الخطوط، شكل الساعة، الإشعارات، الأمان)</li></ul>
-<p class="note">هذه البيانات لا تُرسل إلينا ولا إلى أي جهة أخرى.</p>
+<div class="wrap">
+<header>
+  <div class="brand">BOOKRIVO</div>
+  <div class="lang" role="group" aria-label="Language">
+    <button id="btn-ar" type="button" aria-pressed="true">العربية</button>
+    <button id="btn-en" type="button" aria-pressed="false">English</button>
+  </div>
+</header>
+
+<div data-lang-block="ar" dir="rtl" lang="ar">
+<h1 class="title">سياسة الخصوصية</h1>
+<p class="meta">آخر تحديث: 4 ديسمبر 2026</p>
+<section>
+<h2><span class="n">1</span><span>مقدمة</span></h2>
+<p>هذه السياسة توضح كيف يتعامل تطبيق BookRivo («التطبيق») مع بياناتك. باستخدامك التطبيق فإنك توافق عليها.</p>
 </section>
-<section class="card"><h2><span class="ic">📷</span>الكاميرا والصور</h2>
-<p>يمكنك إضافة غلاف الكتاب (من الكاميرا أو المعرض)، وصورة الملف الشخصي (من المعرض)، وصورة صفحة من كتاب لاستخراج نصها (من الكاميرا أو المعرض).</p>
-<ul><li>يُطلب إذن الكاميرا فقط عندما تختار التقاط صورة.</li><li>لا يصل التطبيق إلا إلى الصور التي تختارها بنفسك.</li><li>يُحفظ الغلاف وصورة الملف الشخصي اللذان تختارهما داخل مساحة التطبيق الخاصة ولا يُرفعان إلى أي مكان.</li><li>الصورة المستخدمة في استخراج النص تُعالج على جهازك ولا تُحفظ؛ يُضاف النص المستخرج فقط إلى ملاحظتك.</li></ul>
+<section class="lead">
+<h2><span class="n">2</span><span>الخلاصة</span></h2>
+<ul>
+<li>لا يوجد تسجيل دخول في التطبيق. تفتحه وتبدأ الاستخدام مباشرة.</li>
+<li>كل بياناتك محفوظة على جهازك فقط، وليس لدينا خادم يستقبلها.</li>
+<li>لا إعلانات ولا أدوات تتبّع أو تحليلات، ولا نبيع بياناتك.</li>
+<li>يستخدم التطبيق الإنترنت فقط للاشتراك المدفوع ولتنزيل نماذج الترجمة.</li>
+</ul>
 </section>
-<section class="card"><h2><span class="ic">🔤</span>استخراج النص والترجمة</h2>
-<ul><li>استخراج النص من الصور (OCR) يتم بالكامل على جهازك.</li><li>ترجمة الملاحظات تتم على الجهاز باستخدام Google ML Kit. عند أول استخدام للغة معيّنة تُحمَّل حزمتها من خوادم Google، أما نص ملاحظتك فلا يُرسل.</li><li>تحديد لغة النص يتم على الجهاز أيضًا.</li></ul>
+<section>
+<h2><span class="n">3</span><span>البيانات المحفوظة على جهازك</span></h2>
+<ul>
+<li>الكتب: العنوان، المؤلف، عدد الصفحات، التقدم، اللون، وصورة الغلاف.</li>
+<li>جلسات القراءة، الإحصائيات، الإنجازات، خطط القراءة، التقويم.</li>
+<li>الملاحظات والنصوص المستخرجة من الصور.</li>
+<li>اسم المستخدم داخل التطبيق وصورة الملف الشخصي (اختيارية).</li>
+<li>إعدادات التطبيق.</li>
+</ul>
+<p>هذه البيانات تبقى على جهازك ولا نصل إليها.</p>
 </section>
-<section class="card"><h2><span class="ic">🔔</span>الإشعارات والأمان والشاشة</h2>
-<ul><li>الإشعارات تذكيرات محلية تُجدول على جهازك، ولا يوجد سيرفر إشعارات.</li><li>قفل البصمة/الوجه يستخدم نظام جهازك. يستقبل BookRivo نتيجة (نجح/فشل) فقط، ولا يرى بياناتك الحيوية ولا يحفظها.</li><li>إذا فعّلت خيار «إبقاء الشاشة مضاءة» فسيبقي التطبيق الشاشة مضاءة أثناء فتحه.</li></ul>
+<section>
+<h2><span class="n">4</span><span>الأذونات</span></h2>
+<div class="table-scroll">
+<table>
+<tr><th>الإذن</th><th>سبب الطلب</th></tr>
+<tr><td>الكاميرا</td><td>عند اختيارك التقاط صورة لاستخراج نص من صفحة كتاب.</td></tr>
+<tr><td>الصور</td><td>عند اختيار غلاف أو صورة شخصية أو صورة لاستخراج النص. يُستخدم منتقي الصور في النظام، فلا يصل التطبيق إلا للصورة التي تختارها.</td></tr>
+<tr><td>الإشعارات</td><td>تذكيرات القراءة. اختياري، ويمكنك إيقافه في أي وقت.</td></tr>
+<tr><td>التشغيل عند بدء الجهاز</td><td>إعادة جدولة التذكيرات بعد إعادة تشغيل الجهاز.</td></tr>
+<tr><td>الاهتزاز</td><td>تنبيهات الإشعارات.</td></tr>
+<tr><td>البصمة</td><td>قفل التطبيق (اختياري). يتم التحقق عبر نظام أندرويد، ولا يستلم التطبيق بيانات بصمتك أو وجهك.</td></tr>
+<tr><td>الإنترنت</td><td>الاشتراك وتنزيل نماذج الترجمة.</td></tr>
+<tr><td>إبقاء الشاشة مضاءة</td><td>أثناء مؤقت القراءة، عند تفعيل هذا الخيار.</td></tr>
+<tr><td>مجلد تختاره</td><td>للنسخ الاحتياطي التلقائي. لا يصل التطبيق إلا إلى المجلد الذي تحدده.</td></tr>
+</table>
+</div>
+<p>يمكنك سحب أي إذن من إعدادات الجهاز في أي وقت.</p>
 </section>
-<section class="card"><h2><span class="ic">💳</span>عمليات الشراء</h2>
-<p>BookRivo تطبيق أندرويد. تتم المدفوعات بالكامل عبر Google Play؛ ولا نرى بيانات بطاقتك أو دفعك ولا نحفظها.</p>
-<p>للتأكد من صحة عملية الشراء، قد يرسل التطبيق إيصال/رمز الشراء إلى سيرفر تحقق. ولا يحتوي على أي من بيانات قراءتك (كتب، ملاحظات، صور) ويُستخدم فقط للتحقق من الشراء.</p>
+<section>
+<h2><span class="n">5</span><span>استخراج النص والترجمة</span></h2>
+<ul>
+<li>استخراج النص من الصور يتم على جهازك بمحرّكين: Tesseract (للعربية) وGoogle ML Kit (لباقي اللغات). لا تُرسل الصور إلى أي جهة.</li>
+<li>الترجمة وتحديد اللغة تعملان على الجهاز عبر Google ML Kit. عند اختيار لغة ترجمة جديدة تُنزَّل نماذجها من Google مرة واحدة، ثم تعمل دون إنترنت. انظر <a href="https://policies.google.com/privacy">سياسة خصوصية Google</a>.</li>
+</ul>
 </section>
-<section class="card"><h2><span class="ic">🛡️</span>ما الذي لا نجمعه</h2>
-<ul><li>لا حساب ولا تسجيل دخول</li><li>لا إعلانات ولا معرّف إعلاني</li><li>لا أدوات تحليل أو تتبّع أو تقارير أعطال</li><li>لا وصول إلى الموقع أو جهات الاتصال أو الميكروفون أو الرسائل</li><li>لا نبيع بياناتك ولا نشاركها</li></ul>
+<section>
+<h2><span class="n">6</span><span>الاشتراك والدفع</span></h2>
+<ul>
+<li>الدفع يتم عبر Google Play، ولا نرى بيانات بطاقتك.</li>
+<li>نستخدم خدمة RevenueCat للتحقق من حالة الاشتراك. تعمل بمعرّف مجهول لا يرتبط باسمك، وتعالج معلومات الشراء ومعلومات تقنية عن الجهاز وعنوان IP. انظر <a href="https://www.revenuecat.com/privacy">سياسة خصوصية RevenueCat</a>.</li>
+<li>نطّلع في لوحتي Google Play Console وRevenueCat على معلومات الشراء (الحالة والتاريخ والمبلغ والبلد)، ونستخدمها لإدارة الاشتراكات فقط.</li>
+<li>الاشتراك يتجدد تلقائيًا ما لم تلغه قبل موعد التجديد من Google Play ← الاشتراكات. بعد الإلغاء تبقى المزايا حتى نهاية الفترة المدفوعة.</li>
+<li>الاسترداد يخضع لسياسة Google Play.</li>
+</ul>
 </section>
-<section class="card"><h2><span class="ic">💾</span>النسخ الاحتياطي والتصدير والحذف</h2>
-<p>تصدير البيانات واسترجاعها يتمان عبر ملفات على جهازك. أنت من يقرر أين يُحفظ الملف المُصدَّر أو يُشارَك، والتطبيق لا يرفعه إلى أي مكان.</p>
-<ul><li>خيار «حذف كل البيانات» في الإعدادات يمسح كل الكتب والملاحظات والإحصائيات والإعدادات من الجهاز.</li><li>حذف التطبيق من الجهاز يحذف بياناته أيضًا.</li><li>النسخ الاحتياطي الخاص بهاتفك من Google قد يشمل بيانات التطبيق حسب إعدادات جهازك؛ وهذا يخضع لجهازك لا لنا.</li></ul>
+<section>
+<h2><span class="n">7</span><span>النسخ الاحتياطي</span></h2>
+<p>تُنشأ ملفات النسخ الاحتياطي بطلبك وتُحفظ في المجلد الذي تختاره أو تُشارك عبر التطبيق الذي تحدده. الملفات غير مشفّرة، فاحفظها في مكان آمن. لا نحصل على أي نسخة منها.</p>
 </section>
-<section class="card"><h2><span class="ic">🤝</span>الأطراف الثالثة</h2>
-<p>لا يشارك BookRivo بياناتك مع أي طرف ثالث. وهذه الخدمات تتدخل فقط في الحالات التالية:</p>
-<ul><li>Google Play – توزيع التطبيق وعمليات الشراء.</li><li>Google ML Kit – تحميل حزم لغات الترجمة.</li><li>WhatsApp – فقط إذا ضغطت «الإبلاغ عن مشكلة» فيُفتح واتساب؛ وما ترسله تحكمه سياسة واتساب نفسه.</li></ul>
+<section>
+<h2><span class="n">8</span><span>مشاركة البيانات</span></h2>
+<p>لا نبيع بياناتك ولا نشاركها، فهي لا تصل إلينا أصلًا. الاتصالات الوحيدة تتم من جهازك مباشرة إلى:</p>
+<ul>
+<li>Google Play: الدفع والاشتراك.</li>
+<li>RevenueCat: التحقق من الاشتراك.</li>
+<li>Google ML Kit: تنزيل نماذج الترجمة.</li>
+</ul>
 </section>
-<section class="card"><h2><span class="ic">👶</span>الأطفال</h2>
-<p>BookRivo أداة قراءة عامة ولا يجمع عمدًا بيانات شخصية من أي شخص، ومنهم الأطفال. ولأن كل شيء يبقى على الجهاز فلا يوجد ما نجمعه.</p>
+<section>
+<h2><span class="n">9</span><span>حذف البيانات</span></h2>
+<ul>
+<li>إلغاء تثبيت التطبيق يحذف بياناتك.</li>
+<li>من الإعدادات ← «حذف كل البيانات» تمسح بياناتك دون إلغاء التثبيت.</li>
+<li>ملفات النسخ الاحتياطي تحذفها بنفسك من المجلد الذي حفظتها فيه.</li>
+<li>سجلات الاشتراك لدى Google وRevenueCat تخضع لسياساتهما، وتتواصل معهما مباشرة بشأنها.</li>
+</ul>
 </section>
-<section class="card"><h2><span class="ic">📝</span>التغييرات على هذه السياسة</h2>
-<p>قد نحدّث هذه السياسة عند تغيّر الميزات. تجد دائمًا آخر نسخة هنا وعلى موقعنا.</p>
+<section>
+<h2><span class="n">10</span><span>الأطفال</span></h2>
+<p>التطبيق غير موجّه للأطفال دون 13 عامًا.</p>
 </section>
-<section class="card"><h2><span class="ic">✉️</span>التواصل</h2>
-<p>لأي سؤال عن الخصوصية تواصل معنا:</p>
-<p class="mail"><a href="mailto:bookrivo.support@gmail.com">bookrivo.support@gmail.com</a></p>
+<section>
+<h2><span class="n">11</span><span>تحديث السياسة</span></h2>
+<p>إذا تغيّرت هذه السياسة سيتغير تاريخ آخر تحديث أعلى الصفحة.</p>
 </section>
-</article>
-</main>
+<section>
+<h2><span class="n">12</span><span>التواصل</span></h2>
+<p><a href="mailto:bookrivo.support@gmail.com">bookrivo.support@gmail.com</a></p>
+</section>
+</div>
+
+<div data-lang-block="en" dir="ltr" lang="en">
+<h1 class="title">Privacy Policy</h1>
+<p class="meta">Last updated: December 4, 2026</p>
+<section>
+<h2><span class="n">1</span><span>Introduction</span></h2>
+<p>This policy explains how the BookRivo app (the “App”) handles your data. By using the App you agree to it.</p>
+</section>
+<section class="lead">
+<h2><span class="n">2</span><span>Summary</span></h2>
+<ul>
+<li>The App has no sign-in. You open it and start using it.</li>
+<li>All your data is stored on your device only. We have no server that receives it.</li>
+<li>No ads, no tracking or analytics tools, and we do not sell your data.</li>
+<li>The App uses the internet only for the paid subscription and for downloading translation models.</li>
+</ul>
+</section>
+<section>
+<h2><span class="n">3</span><span>Data stored on your device</span></h2>
+<ul>
+<li>Books: title, author, page count, progress, color and cover image.</li>
+<li>Reading sessions, statistics, achievements, reading plans, calendar.</li>
+<li>Notes and text extracted from images.</li>
+<li>Your in-app username and an optional profile picture.</li>
+<li>App settings.</li>
+</ul>
+<p>This data stays on your device and we cannot access it.</p>
+</section>
+<section>
+<h2><span class="n">4</span><span>Permissions</span></h2>
+<div class="table-scroll">
+<table>
+<tr><th>Permission</th><th>Why it is requested</th></tr>
+<tr><td>Camera</td><td>When you choose to take a photo to extract text from a book page.</td></tr>
+<tr><td>Photos</td><td>When you pick a cover, a profile picture or an image for text extraction. The system photo picker is used, so the App only gets the image you select.</td></tr>
+<tr><td>Notifications</td><td>Reading reminders. Optional, and you can turn it off at any time.</td></tr>
+<tr><td>Run at device startup</td><td>To reschedule reminders after the device restarts.</td></tr>
+<tr><td>Vibrate</td><td>Notification alerts.</td></tr>
+<tr><td>Biometrics</td><td>App lock (optional). Verification is done by Android; the App never receives your fingerprint or face data.</td></tr>
+<tr><td>Internet</td><td>Subscription and downloading translation models.</td></tr>
+<tr><td>Keep screen on</td><td>During the reading timer, if you enable this option.</td></tr>
+<tr><td>A folder you choose</td><td>For automatic backup. The App can access only the folder you select.</td></tr>
+</table>
+</div>
+<p>You can revoke any permission in your device settings at any time.</p>
+</section>
+<section>
+<h2><span class="n">5</span><span>Text extraction and translation</span></h2>
+<ul>
+<li>Text extraction from images runs on your device using two engines: Tesseract (for Arabic) and Google ML Kit (for other languages). Images are not sent anywhere.</li>
+<li>Translation and language detection run on your device using Google ML Kit. When you choose a new translation language, its model is downloaded once from Google and then works offline. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+</ul>
+</section>
+<section>
+<h2><span class="n">6</span><span>Subscription and payment</span></h2>
+<ul>
+<li>Payment is processed by Google Play. We never see your card details.</li>
+<li>We use RevenueCat to verify subscription status. It works with an anonymous ID that is not linked to your name, and processes purchase information, basic device information and IP address. See the <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a>.</li>
+<li>In the Google Play Console and RevenueCat dashboards we can see purchase information (status, date, amount, country), which we use only to manage subscriptions.</li>
+<li>The subscription renews automatically unless you cancel before the renewal date in Google Play → Subscriptions. After cancelling, you keep access until the end of the paid period.</li>
+<li>Refunds are subject to the Google Play refund policy.</li>
+</ul>
+</section>
+<section>
+<h2><span class="n">7</span><span>Backups</span></h2>
+<p>Backup files are created at your request and saved to the folder you choose or shared through the app you select. They are not encrypted, so keep them somewhere safe. We never receive a copy.</p>
+</section>
+<section>
+<h2><span class="n">8</span><span>Data sharing</span></h2>
+<p>We do not sell or share your data, because it never reaches us. The only connections are made directly from your device to:</p>
+<ul>
+<li>Google Play: payment and subscription.</li>
+<li>RevenueCat: subscription verification.</li>
+<li>Google ML Kit: downloading translation models.</li>
+</ul>
+</section>
+<section>
+<h2><span class="n">9</span><span>Deleting your data</span></h2>
+<ul>
+<li>Uninstalling the App deletes your data.</li>
+<li>Settings → “Delete All Data” erases your data without uninstalling.</li>
+<li>Backup files are deleted by you from the folder where you saved them.</li>
+<li>Subscription records held by Google and RevenueCat are governed by their policies; contact them directly about those.</li>
+</ul>
+</section>
+<section>
+<h2><span class="n">10</span><span>Children</span></h2>
+<p>The App is not directed to children under 13.</p>
+</section>
+<section>
+<h2><span class="n">11</span><span>Policy updates</span></h2>
+<p>If this policy changes, the “Last updated” date at the top will change.</p>
+</section>
+<section>
+<h2><span class="n">12</span><span>Contact</span></h2>
+<p><a href="mailto:bookrivo.support@gmail.com">bookrivo.support@gmail.com</a></p>
+</section>
+</div>
+
+<footer>
+  <a href="terms.html"><span data-l="ar">شروط الاستخدام</span><span data-l="en">Terms of Use</span></a>
+  <span>·</span>
+  <a href="mailto:bookrivo.support@gmail.com">bookrivo.support@gmail.com</a>
+</footer>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement,ar=document.getElementById('btn-ar'),en=document.getElementById('btn-en');
+  function set(l){
+    root.setAttribute('data-lang',l);
+    root.lang=l;root.dir=l==='ar'?'rtl':'ltr';
+    ar.setAttribute('aria-pressed',l==='ar');en.setAttribute('aria-pressed',l==='en');
+    try{localStorage.setItem('lang',l)}catch(e){}
+  }
+  var l='ar';
+  try{l=localStorage.getItem('lang')||((navigator.language||'').indexOf('ar')===0?'ar':'en')}catch(e){}
+  if(location.hash==='#en')l='en';if(location.hash==='#ar')l='ar';
+  ar.onclick=function(){set('ar')};en.onclick=function(){set('en')};
+  set(l);
+})();
+</script>
 </body>
 </html>

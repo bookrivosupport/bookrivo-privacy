@@ -81,7 +81,7 @@ html:not([data-lang]) [data-lang-block="en"]{direction:ltr;text-align:left;margi
 
 <div data-lang-block="ar" dir="rtl" lang="ar">
 <h1 class="title">سياسة الخصوصية</h1>
-<p class="meta">آخر تحديث: 4 ديسمبر 2026</p>
+<p class="meta">آخر تحديث: 11 ديسمبر 2026</p>
 <section>
 <h2><span class="n">1</span><span>مقدمة</span></h2>
 <p>هذه السياسة توضح كيف يتعامل تطبيق BookRivo («التطبيق») مع بياناتك. باستخدامك التطبيق فإنك توافق عليها.</p>
@@ -101,6 +101,8 @@ html:not([data-lang]) [data-lang-block="en"]{direction:ltr;text-align:left;margi
 <li>الكتب: العنوان، المؤلف، عدد الصفحات، التقدم، اللون، وصورة الغلاف.</li>
 <li>جلسات القراءة، الإحصائيات، الإنجازات، خطط القراءة، التقويم.</li>
 <li>الملاحظات والنصوص المستخرجة من الصور.</li>
+<li>أوقات التذكير التي تحددها لخطط القراءة.</li>
+<li>سجل الكتب المكتملة التي حذفتها (العنوان والمؤلف والغلاف) ليبقى ضمن «حصاد السنة».</li>
 <li>اسم المستخدم داخل التطبيق وصورة الملف الشخصي (اختيارية).</li>
 <li>إعدادات التطبيق.</li>
 </ul>
@@ -114,6 +116,7 @@ html:not([data-lang]) [data-lang-block="en"]{direction:ltr;text-align:left;margi
 <tr><td>الكاميرا</td><td>عند اختيارك التقاط صورة لاستخراج نص من صفحة كتاب.</td></tr>
 <tr><td>الصور</td><td>عند اختيار غلاف أو صورة شخصية أو صورة لاستخراج النص. يُستخدم منتقي الصور في النظام، فلا يصل التطبيق إلا للصورة التي تختارها.</td></tr>
 <tr><td>الإشعارات</td><td>تذكيرات القراءة. اختياري، ويمكنك إيقافه في أي وقت.</td></tr>
+<tr><td>التنبيهات والتذكيرات الدقيقة</td><td>إظهار تذكيرات القراءة وتنبيهات الخطط في الوقت الذي تحدده بالضبط.</td></tr>
 <tr><td>التشغيل عند بدء الجهاز</td><td>إعادة جدولة التذكيرات بعد إعادة تشغيل الجهاز.</td></tr>
 <tr><td>الاهتزاز</td><td>تنبيهات الإشعارات.</td></tr>
 <tr><td>البصمة</td><td>قفل التطبيق (اختياري). يتم التحقق عبر نظام أندرويد، ولا يستلم التطبيق بيانات بصمتك أو وجهك.</td></tr>
@@ -144,6 +147,7 @@ html:not([data-lang]) [data-lang-block="en"]{direction:ltr;text-align:left;margi
 <section>
 <h2><span class="n">7</span><span>النسخ الاحتياطي</span></h2>
 <p>تُنشأ ملفات النسخ الاحتياطي بطلبك وتُحفظ في المجلد الذي تختاره أو تُشارك عبر التطبيق الذي تحدده. الملفات غير مشفّرة، فاحفظها في مكان آمن. لا نحصل على أي نسخة منها.</p>
+<p>قد يُدرج نظام أندرويد بيانات التطبيق ضمن النسخ الاحتياطي التلقائي لحساب Google حسب إعدادات جهازك، ونستثني من ذلك رمز الوصول ومعرّف التثبيت. صور المشاركة (مثل حصاد السنة) تُنشأ على جهازك ولا تُحفظ، وتُرسل فقط عبر التطبيق الذي تختاره.</p>
 </section>
 <section>
 <h2><span class="n">8</span><span>مشاركة البيانات</span></h2>
@@ -152,6 +156,7 @@ html:not([data-lang]) [data-lang-block="en"]{direction:ltr;text-align:left;margi
 <li>Google Play: الدفع والاشتراك.</li>
 <li>RevenueCat: التحقق من الاشتراك.</li>
 <li>Google ML Kit: تنزيل نماذج الترجمة.</li>
+<li>خادم BookRivo (Cloudflare Workers): فقط إن أدخلت رمز وصول المراجع، وهي ميزة لمراجعي المتجر. يُرسل رمز الوصول ومعرّف تثبيت عشوائي وعنوان IP للتحقق فقط. لا يتصل المستخدم العادي بهذا الخادم.</li>
 </ul>
 </section>
 <section>
@@ -159,6 +164,7 @@ html:not([data-lang]) [data-lang-block="en"]{direction:ltr;text-align:left;margi
 <ul>
 <li>إلغاء تثبيت التطبيق يحذف بياناتك.</li>
 <li>من الإعدادات ← «حذف كل البيانات» تمسح بياناتك دون إلغاء التثبيت.</li>
+<li>حذف كتاب مكتمل لا يمحو سجله من «حصاد السنة». لمحوه احذف حصاد تلك السنة من القائمة ⋮ في صفحة الحصاد، أو استخدم «حذف كل البيانات».</li>
 <li>ملفات النسخ الاحتياطي تحذفها بنفسك من المجلد الذي حفظتها فيه.</li>
 <li>سجلات الاشتراك لدى Google وRevenueCat تخضع لسياساتهما، وتتواصل معهما مباشرة بشأنها.</li>
 </ul>
@@ -179,7 +185,7 @@ html:not([data-lang]) [data-lang-block="en"]{direction:ltr;text-align:left;margi
 
 <div data-lang-block="en" dir="ltr" lang="en">
 <h1 class="title">Privacy Policy</h1>
-<p class="meta">Last updated: December 4, 2026</p>
+<p class="meta">Last updated: December 11, 2026</p>
 <section>
 <h2><span class="n">1</span><span>Introduction</span></h2>
 <p>This policy explains how the BookRivo app (the “App”) handles your data. By using the App you agree to it.</p>
@@ -199,6 +205,8 @@ html:not([data-lang]) [data-lang-block="en"]{direction:ltr;text-align:left;margi
 <li>Books: title, author, page count, progress, color and cover image.</li>
 <li>Reading sessions, statistics, achievements, reading plans, calendar.</li>
 <li>Notes and text extracted from images.</li>
+<li>Reminder times you set for reading plans.</li>
+<li>A record of completed books you deleted (title, author and cover) so they stay in your “Year in Review”.</li>
 <li>Your in-app username and an optional profile picture.</li>
 <li>App settings.</li>
 </ul>
@@ -212,6 +220,7 @@ html:not([data-lang]) [data-lang-block="en"]{direction:ltr;text-align:left;margi
 <tr><td>Camera</td><td>When you choose to take a photo to extract text from a book page.</td></tr>
 <tr><td>Photos</td><td>When you pick a cover, a profile picture or an image for text extraction. The system photo picker is used, so the App only gets the image you select.</td></tr>
 <tr><td>Notifications</td><td>Reading reminders. Optional, and you can turn it off at any time.</td></tr>
+<tr><td>Exact alarms and reminders</td><td>To show reading reminders and plan alerts at exactly the time you set.</td></tr>
 <tr><td>Run at device startup</td><td>To reschedule reminders after the device restarts.</td></tr>
 <tr><td>Vibrate</td><td>Notification alerts.</td></tr>
 <tr><td>Biometrics</td><td>App lock (optional). Verification is done by Android; the App never receives your fingerprint or face data.</td></tr>
@@ -242,6 +251,7 @@ html:not([data-lang]) [data-lang-block="en"]{direction:ltr;text-align:left;margi
 <section>
 <h2><span class="n">7</span><span>Backups</span></h2>
 <p>Backup files are created at your request and saved to the folder you choose or shared through the app you select. They are not encrypted, so keep them somewhere safe. We never receive a copy.</p>
+<p>Android may include app data in the automatic backup of your Google account, depending on your device settings; we exclude the access token and install identifier from it. Share images (such as the Year in Review) are created on your device, are not saved, and are sent only through the app you choose.</p>
 </section>
 <section>
 <h2><span class="n">8</span><span>Data sharing</span></h2>
@@ -250,6 +260,7 @@ html:not([data-lang]) [data-lang-block="en"]{direction:ltr;text-align:left;margi
 <li>Google Play: payment and subscription.</li>
 <li>RevenueCat: subscription verification.</li>
 <li>Google ML Kit: downloading translation models.</li>
+<li>BookRivo server (Cloudflare Workers): only if you enter a reviewer access code, a feature for store reviewers. The access code, a random install ID and your IP address are sent for verification only. A regular user never connects to this server.</li>
 </ul>
 </section>
 <section>
@@ -257,6 +268,7 @@ html:not([data-lang]) [data-lang-block="en"]{direction:ltr;text-align:left;margi
 <ul>
 <li>Uninstalling the App deletes your data.</li>
 <li>Settings → “Delete All Data” erases your data without uninstalling.</li>
+<li>Deleting a completed book does not erase its record from the “Year in Review”. To erase it, delete that year’s review from the ⋮ menu on the review page, or use “Delete All Data”.</li>
 <li>Backup files are deleted by you from the folder where you saved them.</li>
 <li>Subscription records held by Google and RevenueCat are governed by their policies; contact them directly about those.</li>
 </ul>
